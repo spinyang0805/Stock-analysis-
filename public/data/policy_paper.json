@@ -21,7 +21,7 @@
     "BH": "0050 buy and hold (reference)"
    }
   },
-  "generated_at": "2026-11-26 20:08"
+  "generated_at": "2026-12-01 00:03"
  },
  "corporate_actions": [],
  "lines": {
@@ -130,9 +130,17 @@
     [
      "2026-11-26",
      0.92584
+    ],
+    [
+     "2026-11-27",
+     0.92378
+    ],
+    [
+     "2026-11-30",
+     0.94444
     ]
    ],
-   "weight": 0.4605,
+   "weight": 0.4711,
    "decision_log": [
     {
      "decided": "2026-10-20",
@@ -143,7 +151,7 @@
    "pending_weight": null,
    "max_drawdown": -0.1127,
    "cagr": null,
-   "total_return": -0.0742
+   "total_return": -0.0556
   },
   "C1": {
    "nav": [
@@ -250,9 +258,17 @@
     [
      "2026-11-26",
      0.92455
+    ],
+    [
+     "2026-11-27",
+     0.92243
+    ],
+    [
+     "2026-11-30",
+     0.94363
     ]
    ],
-   "weight": 0.4731,
+   "weight": 0.4838,
    "decision_log": [
     {
      "decided": "2026-10-20",
@@ -268,7 +284,7 @@
    "pending_weight": null,
    "max_drawdown": -0.115,
    "cagr": null,
-   "total_return": -0.0754
+   "total_return": -0.0564
   },
   "C8": {
    "nav": [
@@ -375,9 +391,17 @@
     [
      "2026-11-26",
      0.83442
+    ],
+    [
+     "2026-11-27",
+     0.83278
+    ],
+    [
+     "2026-11-30",
+     0.84926
     ]
    ],
-   "weight": 0.4076,
+   "weight": 0.418,
    "decision_log": [
     {
      "decided": "2026-10-20",
@@ -393,7 +417,7 @@
    "pending_weight": null,
    "max_drawdown": -0.1963,
    "cagr": null,
-   "total_return": -0.1656
+   "total_return": -0.1507
   },
   "VT15": {
    "nav": [
@@ -500,9 +524,17 @@
     [
      "2026-11-26",
      0.9048
+    ],
+    [
+     "2026-11-27",
+     0.90272
+    ],
+    [
+     "2026-11-30",
+     0.92139
     ]
    ],
-   "weight": 0.4737,
+   "weight": 0.3637,
    "decision_log": [
     {
      "decided": "2026-10-20",
@@ -533,12 +565,17 @@
      "decided": "2026-11-20",
      "filled": "2026-11-23",
      "target_weight": 0.45
+    },
+    {
+     "decided": "2026-11-27",
+     "filled": "2026-11-30",
+     "target_weight": 0.36
     }
    ],
    "pending_weight": null,
    "max_drawdown": -0.1338,
    "cagr": null,
-   "total_return": -0.0952
+   "total_return": -0.0786
   },
   "BH": {
    "nav": [
@@ -645,6 +682,14 @@
     [
      "2026-11-26",
      0.85182
+    ],
+    [
+     "2026-11-27",
+     0.84769
+    ],
+    [
+     "2026-11-30",
+     0.88898
     ]
    ],
    "weight": 1.0,
@@ -658,10 +703,10 @@
    "pending_weight": null,
    "max_drawdown": -0.2252,
    "cagr": null,
-   "total_return": -0.1482
+   "total_return": -0.111
   }
  },
- "updated": "20261126",
- "sessions": 25,
+ "updated": "20261130",
+ "sessions": 27,
  "next_c10_decision": "2026-12-31"
 }
