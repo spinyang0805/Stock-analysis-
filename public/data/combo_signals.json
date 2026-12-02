@@ -1,8 +1,8 @@
 {
- "updated": "20261130",
- "next_trade_date": "20261201",
+ "updated": "20261202",
+ "next_trade_date": "20261203",
  "live_since": "20261019",
- "generated_at": "2026-12-01 00:13",
+ "generated_at": "2026-12-02 08:43",
  "rule": "combo_strictB",
  "new_today": [],
  "positions": [
@@ -37,7 +37,7 @@
    "ret": 0.0323,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "1102",
@@ -72,7 +72,7 @@
    "ret": -0.0682,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "1709",
@@ -110,7 +110,7 @@
    "ret": 0.2308,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2006",
@@ -139,7 +139,7 @@
    "ret": -0.0145,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2030",
@@ -176,7 +176,7 @@
    "ret": 0.02,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2221",
@@ -203,10 +203,10 @@
    },
    "entry_date": "20260902",
    "entry_price": 78.5,
-   "last_close": 121.0,
-   "days": 59,
-   "ret": 0.5414,
-   "in_rank": false,
+   "last_close": 126.0,
+   "days": 61,
+   "ret": 0.6051,
+   "in_rank": true,
    "replayed": true,
    "support": false
   },
@@ -235,7 +235,7 @@
    "ret": 0.5726,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2412",
@@ -262,7 +262,7 @@
    "ret": 0.2,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2466",
@@ -292,7 +292,7 @@
    "ret": 2.8038,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2603",
@@ -330,7 +330,7 @@
    "ret": 0.0039,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2618",
@@ -365,7 +365,7 @@
    "ret": 0.1483,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2834",
@@ -393,7 +393,7 @@
    "ret": -0.0208,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2880",
@@ -429,7 +429,7 @@
    "ret": 0.0354,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2884",
@@ -462,7 +462,7 @@
    "ret": 0.0025,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2886",
@@ -488,7 +488,7 @@
    "ret": -0.0681,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2891",
@@ -521,7 +521,7 @@
    "ret": -0.0185,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2892",
@@ -554,7 +554,7 @@
    "ret": 0.0423,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "3029",
@@ -588,7 +588,7 @@
    "ret": 0.0982,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "3045",
@@ -618,7 +618,7 @@
    "ret": 0.0873,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "4961",
@@ -651,7 +651,7 @@
    "ret": 0.0294,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "5876",
@@ -683,7 +683,7 @@
    "ret": 0.1853,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "5880",
@@ -720,7 +720,7 @@
    "ret": 0.0611,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "6199",
@@ -744,9 +744,9 @@
    },
    "entry_date": "20260917",
    "entry_price": 102.5,
-   "last_close": 174.0,
-   "days": 48,
-   "ret": 0.6976,
+   "last_close": 175.0,
+   "days": 50,
+   "ret": 0.7073,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -777,7 +777,7 @@
    "ret": 0.212,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "6416",
@@ -813,7 +813,7 @@
    "ret": 0.0291,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "6782",
@@ -852,7 +852,7 @@
    "ret": 0.3778,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "7799",
@@ -882,7 +882,7 @@
    "ret": 0.0833,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "9904",
@@ -915,7 +915,7 @@
    "ret": -0.0157,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": null
   },
   {
    "stock_id": "2468",
@@ -945,7 +945,7 @@
      "月營收年增 >20% 且加速"
     ]
    },
-   "support": false,
+   "support": null,
    "in_rank": false,
    "replayed": false,
    "entry_date": "20261027",
@@ -7026,31 +7026,31 @@
   }
  ],
  "rank_lights": {
-  "7610": "red",
-  "2408": "red",
-  "3081": "red",
-  "2305": "yellow",
-  "3498": "yellow",
-  "3167": "red",
-  "2344": "red",
-  "3234": "red",
-  "2337": "red",
-  "3006": "red",
   "7828": "red",
-  "6213": "red",
-  "2383": "red",
+  "3081": "red",
+  "3498": "red",
+  "5475": "yellow",
+  "5386": "red",
+  "6187": "red",
+  "7792": "red",
+  "3234": "red",
+  "2221": "yellow",
+  "6234": "yellow",
+  "4542": "red",
+  "5274": "red",
+  "5351": "red",
   "5289": "red",
   "6274": "red",
-  "6834": "red",
-  "3443": "yellow",
-  "5351": "red",
-  "2360": "red",
-  "3135": "red"
+  "6727": "red",
+  "6173": "red",
+  "7734": "red",
+  "6538": "yellow",
+  "6207": "red"
  },
  "summary": {
-  "n": 121,
-  "win": 0.149,
-  "mean": -0.0929
+  "n": 120,
+  "win": 0.15,
+  "mean": -0.0927
  },
  "intraday_watch": []
 }
