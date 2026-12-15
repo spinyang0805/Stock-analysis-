@@ -1,8 +1,8 @@
 {
- "updated": "20261210",
- "next_trade_date": "20261211",
+ "updated": "20261214",
+ "next_trade_date": "20261215",
  "live_since": "20261019",
- "generated_at": "2026-12-11 04:23",
+ "generated_at": "2026-12-15 08:32",
  "rule": "combo_strictB",
  "new_today": [],
  "positions": [
@@ -32,9 +32,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 24.75,
-   "last_close": 24.4,
-   "days": 73,
-   "ret": 0.0055,
+   "last_close": 23.5,
+   "days": 75,
+   "ret": -0.0316,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -70,9 +70,9 @@
    },
    "entry_date": "20260825",
    "entry_price": 34.4,
-   "last_close": 39.7,
-   "days": 71,
-   "ret": 0.1874,
+   "last_close": 34.25,
+   "days": 73,
+   "ret": 0.0244,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -99,9 +99,9 @@
    },
    "entry_date": "20260918",
    "entry_price": 83.0,
-   "last_close": 90.1,
-   "days": 53,
-   "ret": 0.0559,
+   "last_close": 87.0,
+   "days": 55,
+   "ret": 0.0195,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -136,9 +136,9 @@
    },
    "entry_date": "20260824",
    "entry_price": 22.55,
-   "last_close": 25.95,
-   "days": 72,
-   "ret": 0.1433,
+   "last_close": 23.95,
+   "days": 74,
+   "ret": 0.0552,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -168,9 +168,9 @@
    },
    "entry_date": "20260902",
    "entry_price": 78.5,
-   "last_close": 123.5,
-   "days": 67,
-   "ret": 0.5732,
+   "last_close": 136.0,
+   "days": 69,
+   "ret": 0.7325,
    "in_rank": true,
    "replayed": true,
    "support": false
@@ -195,9 +195,9 @@
    },
    "entry_date": "20260915",
    "entry_price": 70.9,
-   "last_close": 124.5,
-   "days": 56,
-   "ret": 0.7327,
+   "last_close": 127.5,
+   "days": 58,
+   "ret": 0.7744,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -223,7 +223,7 @@
    "entry_date": "20260903",
    "entry_price": 137.5,
    "last_close": 169.0,
-   "days": 64,
+   "days": 66,
    "ret": 0.2596,
    "in_rank": false,
    "replayed": true,
@@ -252,9 +252,9 @@
    },
    "entry_date": "20260824",
    "entry_price": 104.5,
-   "last_close": 397.5,
-   "days": 72,
-   "ret": 2.6789,
+   "last_close": 383.0,
+   "days": 74,
+   "ret": 2.5447,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -290,9 +290,9 @@
    },
    "entry_date": "20261013",
    "entry_price": 253.5,
-   "last_close": 259.5,
-   "days": 39,
-   "ret": 0.0177,
+   "last_close": 251.5,
+   "days": 41,
+   "ret": -0.0137,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -325,9 +325,9 @@
    },
    "entry_date": "20260827",
    "entry_price": 43.5,
-   "last_close": 43.95,
-   "days": 69,
-   "ret": 0.0772,
+   "last_close": 44.85,
+   "days": 71,
+   "ret": 0.0993,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -361,9 +361,9 @@
    },
    "entry_date": "20260904",
    "entry_price": 43.75,
-   "last_close": 41.45,
-   "days": 63,
-   "ret": 0.0255,
+   "last_close": 41.75,
+   "days": 65,
+   "ret": 0.033,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -394,9 +394,9 @@
    },
    "entry_date": "20260901",
    "entry_price": 39.45,
-   "last_close": 39.7,
-   "days": 66,
-   "ret": 0.0179,
+   "last_close": 38.25,
+   "days": 68,
+   "ret": -0.0193,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -429,7 +429,7 @@
    "entry_date": "20260909",
    "entry_price": 112.0,
    "last_close": 150.0,
-   "days": 60,
+   "days": 62,
    "ret": 0.2575,
    "in_rank": false,
    "replayed": true,
@@ -458,9 +458,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 114.5,
-   "last_close": 126.5,
-   "days": 73,
-   "ret": 0.1228,
+   "last_close": 130.0,
+   "days": 75,
+   "ret": 0.1539,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -491,9 +491,9 @@
    },
    "entry_date": "20260903",
    "entry_price": 170.0,
-   "last_close": 183.5,
-   "days": 64,
-   "ret": 0.0733,
+   "last_close": 181.0,
+   "days": 66,
+   "ret": 0.0587,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -523,9 +523,9 @@
    },
    "entry_date": "20260902",
    "entry_price": 44.8,
-   "last_close": 51.9,
-   "days": 65,
-   "ret": 0.1968,
+   "last_close": 50.7,
+   "days": 67,
+   "ret": 0.1691,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -560,9 +560,9 @@
    },
    "entry_date": "20260901",
    "entry_price": 25.35,
-   "last_close": 26.2,
-   "days": 66,
-   "ret": 0.0531,
+   "last_close": 25.35,
+   "days": 68,
+   "ret": 0.0189,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -589,37 +589,9 @@
    },
    "entry_date": "20260917",
    "entry_price": 102.5,
-   "last_close": 183.0,
-   "days": 56,
-   "ret": 0.7854,
-   "in_rank": false,
-   "replayed": true,
-   "support": false
-  },
-  {
-   "stock_id": "6226",
-   "name": "光鼎",
-   "signal_date": "20260819",
-   "status": "holding",
-   "signal_close": 21.3,
-   "buy_reasons": {
-    "突破": [
-     "突破下降趨勢線"
-    ],
-    "資金": [
-     "量比>2.0 且收紅",
-     "量比>1.5 且收紅",
-     "量縮後放量收紅"
-    ],
-    "營收": [
-     "月營收年增 >20% 且加速"
-    ]
-   },
-   "entry_date": "20260820",
-   "entry_price": 21.7,
-   "last_close": 23.65,
-   "days": 74,
-   "ret": 0.094,
+   "last_close": 183.5,
+   "days": 58,
+   "ret": 0.7902,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -653,9 +625,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 103.0,
-   "last_close": 130.0,
-   "days": 73,
-   "ret": 0.1634,
+   "last_close": 133.0,
+   "days": 75,
+   "ret": 0.1902,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -692,9 +664,9 @@
    },
    "entry_date": "20260826",
    "entry_price": 225.0,
-   "last_close": 340.5,
-   "days": 70,
-   "ret": 0.4846,
+   "last_close": 343.0,
+   "days": 72,
+   "ret": 0.4955,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -722,9 +694,9 @@
    },
    "entry_date": "20260908",
    "entry_price": 396.0,
-   "last_close": 504.0,
-   "days": 61,
-   "ret": 0.3078,
+   "last_close": 505.0,
+   "days": 63,
+   "ret": 0.3104,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -762,12 +734,58 @@
    "replayed": false,
    "entry_date": "20261027",
    "entry_price": 55.5,
-   "last_close": 73.5,
-   "days": 31,
-   "ret": 0.284
+   "last_close": 72.3,
+   "days": 33,
+   "ret": 0.263
   }
  ],
  "closed": [
+  {
+   "stock_id": "6226",
+   "name": "光鼎",
+   "signal_date": "20260819",
+   "status": "closed",
+   "signal_close": 21.3,
+   "buy_reasons": {
+    "突破": [
+     "突破下降趨勢線"
+    ],
+    "資金": [
+     "量比>2.0 且收紅",
+     "量比>1.5 且收紅",
+     "量縮後放量收紅"
+    ],
+    "營收": [
+     "月營收年增 >20% 且加速"
+    ]
+   },
+   "entry_date": "20260820",
+   "entry_price": 21.7,
+   "last_close": 21.3,
+   "days": 75,
+   "ret": 0.0313,
+   "in_rank": false,
+   "replayed": true,
+   "support": false,
+   "sell_reasons": {
+    "結構破壞": [
+     "頭頭低確認",
+     "轉為空頭結構（頭頭低＋底底低）",
+     "N 字下跌（高點下降跌破前低）",
+     "均線空頭排列成形"
+    ],
+    "環境轉壞": [
+     "相對大盤強度創 60 日新低"
+    ],
+    "第四階段": [
+     "收盤跌破下彎的季線"
+    ]
+   },
+   "sell_signal_date": "20261211",
+   "exit_date": "20261214",
+   "exit_price": 22.4,
+   "closed_on": "20261214"
+  },
   {
    "stock_id": "2892",
    "name": "第一金",
@@ -6763,59 +6781,6 @@
    "exit_date": "20261104",
    "exit_price": 830.0,
    "closed_on": "20261104"
-  },
-  {
-   "stock_id": "3167",
-   "name": "大量",
-   "signal_date": "20261001",
-   "status": "closed",
-   "signal_close": 975.0,
-   "buy_reasons": {
-    "突破": [
-     "收盤突破前 20 日高",
-     "收盤突破前 55 日高",
-     "N 字上攻（低點墊高突破前高）",
-     "向上跳空缺口且收紅"
-    ],
-    "資金": [
-     "量比>1.5 且收紅"
-    ],
-    "籌碼": [
-     "投信連 3 日買超"
-    ],
-    "相對強度": [
-     "相對大盤強度創 60 日新高"
-    ],
-    "營收": [
-     "月營收創 12 個月新高",
-     "月營收年增 >20% 且加速"
-    ]
-   },
-   "entry_date": "20261002",
-   "entry_price": 983.0,
-   "last_close": 863.0,
-   "days": 20,
-   "ret": -0.1596,
-   "in_rank": true,
-   "replayed": true,
-   "support": false,
-   "sell_reasons": {
-    "停損": [
-     "收盤比買價跌 10%"
-    ],
-    "結構破壞": [
-     "頭頭低確認",
-     "N 字下跌（高點下降跌破前低）",
-     "跌破上升趨勢線"
-    ],
-    "籌碼賣出": [
-     "千張大戶連 2 週減、股東人數增（籌碼分散）"
-    ]
-   },
-   "sell_signal_date": "20261103",
-   "exit_date": "20261104",
-   "exit_price": 830.0,
-   "closed_on": "20261104"
   }
  ],
  "rank_lights": {
@@ -6842,8 +6807,8 @@
  },
  "summary": {
   "n": 121,
-  "win": 0.149,
-  "mean": -0.0889
+  "win": 0.157,
+  "mean": -0.0875
  },
  "intraday_watch": []
 }
