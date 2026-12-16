@@ -1,8 +1,8 @@
 {
- "updated": "20261214",
- "next_trade_date": "20261215",
+ "updated": "20261215",
+ "next_trade_date": "20261216",
  "live_since": "20261019",
- "generated_at": "2026-12-15 08:32",
+ "generated_at": "2026-12-16 05:08",
  "rule": "combo_strictB",
  "new_today": [],
  "positions": [
@@ -32,9 +32,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 24.75,
-   "last_close": 23.5,
-   "days": 75,
-   "ret": -0.0316,
+   "last_close": 23.0,
+   "days": 76,
+   "ret": -0.0522,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -70,9 +70,9 @@
    },
    "entry_date": "20260825",
    "entry_price": 34.4,
-   "last_close": 34.25,
-   "days": 73,
-   "ret": 0.0244,
+   "last_close": 33.35,
+   "days": 74,
+   "ret": -0.0025,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -99,9 +99,9 @@
    },
    "entry_date": "20260918",
    "entry_price": 83.0,
-   "last_close": 87.0,
-   "days": 55,
-   "ret": 0.0195,
+   "last_close": 86.0,
+   "days": 56,
+   "ret": 0.0078,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -136,9 +136,9 @@
    },
    "entry_date": "20260824",
    "entry_price": 22.55,
-   "last_close": 23.95,
-   "days": 74,
-   "ret": 0.0552,
+   "last_close": 23.9,
+   "days": 75,
+   "ret": 0.053,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -168,9 +168,9 @@
    },
    "entry_date": "20260902",
    "entry_price": 78.5,
-   "last_close": 136.0,
-   "days": 69,
-   "ret": 0.7325,
+   "last_close": 127.5,
+   "days": 70,
+   "ret": 0.6242,
    "in_rank": true,
    "replayed": true,
    "support": false
@@ -196,7 +196,7 @@
    "entry_date": "20260915",
    "entry_price": 70.9,
    "last_close": 127.5,
-   "days": 58,
+   "days": 59,
    "ret": 0.7744,
    "in_rank": false,
    "replayed": true,
@@ -222,9 +222,9 @@
    },
    "entry_date": "20260903",
    "entry_price": 137.5,
-   "last_close": 169.0,
-   "days": 66,
-   "ret": 0.2596,
+   "last_close": 172.5,
+   "days": 67,
+   "ret": 0.2857,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -252,9 +252,9 @@
    },
    "entry_date": "20260824",
    "entry_price": 104.5,
-   "last_close": 383.0,
-   "days": 74,
-   "ret": 2.5447,
+   "last_close": 404.0,
+   "days": 75,
+   "ret": 2.739,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -290,9 +290,9 @@
    },
    "entry_date": "20261013",
    "entry_price": 253.5,
-   "last_close": 251.5,
-   "days": 41,
-   "ret": -0.0137,
+   "last_close": 247.0,
+   "days": 42,
+   "ret": -0.0314,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -325,9 +325,9 @@
    },
    "entry_date": "20260827",
    "entry_price": 43.5,
-   "last_close": 44.85,
-   "days": 71,
-   "ret": 0.0993,
+   "last_close": 43.35,
+   "days": 72,
+   "ret": 0.0625,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -361,9 +361,9 @@
    },
    "entry_date": "20260904",
    "entry_price": 43.75,
-   "last_close": 41.75,
-   "days": 65,
-   "ret": 0.033,
+   "last_close": 40.35,
+   "days": 66,
+   "ret": -0.0017,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -372,7 +372,7 @@
    "stock_id": "2884",
    "name": "玉山金",
    "signal_date": "20260831",
-   "status": "holding",
+   "status": "sell_signal",
    "signal_close": 39.75,
    "buy_reasons": {
     "突破": [
@@ -394,12 +394,28 @@
    },
    "entry_date": "20260901",
    "entry_price": 39.45,
-   "last_close": 38.25,
-   "days": 68,
-   "ret": -0.0193,
+   "last_close": 37.6,
+   "days": 69,
+   "ret": -0.0359,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": false,
+   "sell_reasons": {
+    "結構破壞": [
+     "頭頭低確認",
+     "均線空頭排列成形"
+    ],
+    "資金流出": [
+     "OBV 20/60 死亡交叉"
+    ],
+    "籌碼賣出": [
+     "千張大戶連 2 週減、股東人數增（籌碼分散）"
+    ],
+    "第四階段": [
+     "收盤跌破下彎的季線"
+    ]
+   },
+   "sell_signal_date": "20261215"
   },
   {
    "stock_id": "3029",
@@ -428,9 +444,9 @@
    },
    "entry_date": "20260909",
    "entry_price": 112.0,
-   "last_close": 150.0,
-   "days": 62,
-   "ret": 0.2575,
+   "last_close": 147.5,
+   "days": 63,
+   "ret": 0.2365,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -458,9 +474,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 114.5,
-   "last_close": 130.0,
-   "days": 75,
-   "ret": 0.1539,
+   "last_close": 131.0,
+   "days": 76,
+   "ret": 0.1628,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -491,9 +507,9 @@
    },
    "entry_date": "20260903",
    "entry_price": 170.0,
-   "last_close": 181.0,
-   "days": 66,
-   "ret": 0.0587,
+   "last_close": 175.5,
+   "days": 67,
+   "ret": 0.0265,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -523,9 +539,9 @@
    },
    "entry_date": "20260902",
    "entry_price": 44.8,
-   "last_close": 50.7,
-   "days": 67,
-   "ret": 0.1691,
+   "last_close": 49.1,
+   "days": 68,
+   "ret": 0.1322,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -560,9 +576,9 @@
    },
    "entry_date": "20260901",
    "entry_price": 25.35,
-   "last_close": 25.35,
-   "days": 68,
-   "ret": 0.0189,
+   "last_close": 24.9,
+   "days": 69,
+   "ret": 0.0009,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -589,9 +605,9 @@
    },
    "entry_date": "20260917",
    "entry_price": 102.5,
-   "last_close": 183.5,
-   "days": 58,
-   "ret": 0.7902,
+   "last_close": 182.5,
+   "days": 59,
+   "ret": 0.7805,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -625,9 +641,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 103.0,
-   "last_close": 133.0,
-   "days": 75,
-   "ret": 0.1902,
+   "last_close": 146.0,
+   "days": 76,
+   "ret": 0.3065,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -664,9 +680,9 @@
    },
    "entry_date": "20260826",
    "entry_price": 225.0,
-   "last_close": 343.0,
-   "days": 72,
-   "ret": 0.4955,
+   "last_close": 326.5,
+   "days": 73,
+   "ret": 0.4236,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -694,9 +710,9 @@
    },
    "entry_date": "20260908",
    "entry_price": 396.0,
-   "last_close": 505.0,
-   "days": 63,
-   "ret": 0.3104,
+   "last_close": 479.0,
+   "days": 64,
+   "ret": 0.2429,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -734,9 +750,9 @@
    "replayed": false,
    "entry_date": "20261027",
    "entry_price": 55.5,
-   "last_close": 72.3,
-   "days": 33,
-   "ret": 0.263
+   "last_close": 73.0,
+   "days": 34,
+   "ret": 0.2752
   }
  ],
  "closed": [
@@ -6806,9 +6822,9 @@
   "6207": "red"
  },
  "summary": {
-  "n": 121,
-  "win": 0.157,
-  "mean": -0.0875
+  "n": 120,
+  "win": 0.158,
+  "mean": -0.0869
  },
  "intraday_watch": []
 }
