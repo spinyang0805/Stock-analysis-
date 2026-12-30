@@ -1,57 +1,11 @@
 {
- "updated": "20261229",
- "next_trade_date": "20261230",
+ "updated": "20261230",
+ "next_trade_date": "20261231",
  "live_since": "20261019",
- "generated_at": "2026-12-29 18:47",
+ "generated_at": "2026-12-30 18:29",
  "rule": "combo_strictB",
  "new_today": [],
  "positions": [
-  {
-   "stock_id": "1101",
-   "name": "台泥",
-   "signal_date": "20260820",
-   "status": "sell_signal",
-   "signal_close": 24.8,
-   "buy_reasons": {
-    "突破": [
-     "均線糾結後帶量突破"
-    ],
-    "資金": [
-     "量比>1.5 且收紅"
-    ],
-    "籌碼": [
-     "外資連 3 日買超",
-     "外資連 5 日買超",
-     "外資+投信連 3 日買超",
-     "外資+投信連 5 日買超",
-     "融資減少且站穩上揚月線"
-    ],
-    "營收": [
-     "月營收年增 >20% 且加速"
-    ]
-   },
-   "entry_date": "20260821",
-   "entry_price": 24.75,
-   "last_close": 24.2,
-   "days": 85,
-   "ret": -0.0027,
-   "in_rank": false,
-   "replayed": true,
-   "support": false,
-   "sell_reasons": {
-    "結構破壞": [
-     "底底低確認",
-     "轉為空頭結構（頭頭低＋底底低）"
-    ],
-    "籌碼賣出": [
-     "千張大戶連 2 週減、股東人數增（籌碼分散）"
-    ],
-    "第四階段": [
-     "收盤跌破下彎的季線"
-    ]
-   },
-   "sell_signal_date": "20261229"
-  },
   {
    "stock_id": "2006",
    "name": "東和鋼鐵",
@@ -74,9 +28,9 @@
    },
    "entry_date": "20260918",
    "entry_price": 83.0,
-   "last_close": 89.0,
-   "days": 65,
-   "ret": 0.043,
+   "last_close": 91.3,
+   "days": 66,
+   "ret": 0.0699,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -85,7 +39,7 @@
    "stock_id": "2030",
    "name": "彰源",
    "signal_date": "20260821",
-   "status": "holding",
+   "status": "sell_signal",
    "signal_close": 22.3,
    "buy_reasons": {
     "突破": [
@@ -111,12 +65,18 @@
    },
    "entry_date": "20260824",
    "entry_price": 22.55,
-   "last_close": 24.55,
-   "days": 84,
-   "ret": 0.0816,
+   "last_close": 24.8,
+   "days": 85,
+   "ret": 0.0927,
    "in_rank": false,
    "replayed": true,
-   "support": false
+   "support": false,
+   "sell_reasons": {
+    "第四階段": [
+     "收盤跌破下彎的季線"
+    ]
+   },
+   "sell_signal_date": "20261230"
   },
   {
    "stock_id": "2221",
@@ -143,9 +103,9 @@
    },
    "entry_date": "20260902",
    "entry_price": 78.5,
-   "last_close": 109.0,
-   "days": 77,
-   "ret": 0.3415,
+   "last_close": 116.5,
+   "days": 78,
+   "ret": 0.4339,
    "in_rank": true,
    "replayed": true,
    "support": false
@@ -170,9 +130,9 @@
    },
    "entry_date": "20260915",
    "entry_price": 70.9,
-   "last_close": 144.0,
-   "days": 68,
-   "ret": 1.0041,
+   "last_close": 144.5,
+   "days": 69,
+   "ret": 1.011,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -197,9 +157,9 @@
    },
    "entry_date": "20260903",
    "entry_price": 137.5,
-   "last_close": 172.0,
-   "days": 76,
-   "ret": 0.282,
+   "last_close": 175.0,
+   "days": 77,
+   "ret": 0.3043,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -227,9 +187,9 @@
    },
    "entry_date": "20260824",
    "entry_price": 104.5,
-   "last_close": 410.0,
-   "days": 84,
-   "ret": 2.7946,
+   "last_close": 450.0,
+   "days": 85,
+   "ret": 3.1648,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -265,9 +225,9 @@
    },
    "entry_date": "20261013",
    "entry_price": 253.5,
-   "last_close": 261.0,
-   "days": 51,
-   "ret": 0.0236,
+   "last_close": 269.5,
+   "days": 52,
+   "ret": 0.0569,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -300,9 +260,9 @@
    },
    "entry_date": "20260827",
    "entry_price": 43.5,
-   "last_close": 46.0,
-   "days": 81,
-   "ret": 0.1274,
+   "last_close": 47.5,
+   "days": 82,
+   "ret": 0.1642,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -334,9 +294,9 @@
    },
    "entry_date": "20260909",
    "entry_price": 112.0,
-   "last_close": 170.5,
-   "days": 72,
-   "ret": 0.4294,
+   "last_close": 184.5,
+   "days": 73,
+   "ret": 0.5467,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -364,9 +324,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 114.5,
-   "last_close": 126.0,
-   "days": 85,
-   "ret": 0.1184,
+   "last_close": 129.0,
+   "days": 86,
+   "ret": 0.145,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -397,9 +357,9 @@
    },
    "entry_date": "20260903",
    "entry_price": 170.0,
-   "last_close": 188.0,
-   "days": 76,
-   "ret": 0.0996,
+   "last_close": 184.5,
+   "days": 77,
+   "ret": 0.0791,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -429,9 +389,9 @@
    },
    "entry_date": "20260902",
    "entry_price": 44.8,
-   "last_close": 49.8,
-   "days": 77,
-   "ret": 0.1484,
+   "last_close": 49.1,
+   "days": 78,
+   "ret": 0.1322,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -459,7 +419,7 @@
    "entry_date": "20260917",
    "entry_price": 102.5,
    "last_close": 191.0,
-   "days": 66,
+   "days": 67,
    "ret": 0.8433,
    "in_rank": false,
    "replayed": true,
@@ -494,9 +454,9 @@
    },
    "entry_date": "20260821",
    "entry_price": 103.0,
-   "last_close": 208.5,
-   "days": 85,
-   "ret": 0.8659,
+   "last_close": 220.5,
+   "days": 86,
+   "ret": 0.9732,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -533,9 +493,9 @@
    },
    "entry_date": "20260826",
    "entry_price": 225.0,
-   "last_close": 346.5,
-   "days": 82,
-   "ret": 0.5108,
+   "last_close": 348.0,
+   "days": 83,
+   "ret": 0.5173,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -563,9 +523,9 @@
    },
    "entry_date": "20260908",
    "entry_price": 396.0,
-   "last_close": 486.0,
-   "days": 73,
-   "ret": 0.2611,
+   "last_close": 476.0,
+   "days": 74,
+   "ret": 0.2351,
    "in_rank": false,
    "replayed": true,
    "support": false
@@ -603,12 +563,61 @@
    "replayed": false,
    "entry_date": "20261027",
    "entry_price": 55.5,
-   "last_close": 61.3,
-   "days": 43,
-   "ret": 0.0708
+   "last_close": 65.0,
+   "days": 44,
+   "ret": 0.1355
   }
  ],
  "closed": [
+  {
+   "stock_id": "1101",
+   "name": "台泥",
+   "signal_date": "20260820",
+   "status": "closed",
+   "signal_close": 24.8,
+   "buy_reasons": {
+    "突破": [
+     "均線糾結後帶量突破"
+    ],
+    "資金": [
+     "量比>1.5 且收紅"
+    ],
+    "籌碼": [
+     "外資連 3 日買超",
+     "外資連 5 日買超",
+     "外資+投信連 3 日買超",
+     "外資+投信連 5 日買超",
+     "融資減少且站穩上揚月線"
+    ],
+    "營收": [
+     "月營收年增 >20% 且加速"
+    ]
+   },
+   "entry_date": "20260821",
+   "entry_price": 24.75,
+   "last_close": 24.15,
+   "days": 85,
+   "ret": -0.0094,
+   "in_rank": false,
+   "replayed": true,
+   "support": false,
+   "sell_reasons": {
+    "結構破壞": [
+     "底底低確認",
+     "轉為空頭結構（頭頭低＋底底低）"
+    ],
+    "籌碼賣出": [
+     "千張大戶連 2 週減、股東人數增（籌碼分散）"
+    ],
+    "第四階段": [
+     "收盤跌破下彎的季線"
+    ]
+   },
+   "sell_signal_date": "20261229",
+   "exit_date": "20261230",
+   "exit_price": 24.15,
+   "closed_on": "20261230"
+  },
   {
    "stock_id": "1709",
    "name": "和益",
@@ -6613,48 +6622,6 @@
    "exit_date": "20261104",
    "exit_price": 265.0,
    "closed_on": "20261104"
-  },
-  {
-   "stock_id": "5269",
-   "name": "祥碩",
-   "signal_date": "20261012",
-   "status": "closed",
-   "signal_close": 1540.0,
-   "buy_reasons": {
-    "突破": [
-     "收盤突破前 20 日高",
-     "收盤突破前 55 日高",
-     "W 底突破頸線",
-     "向上跳空缺口且收紅"
-    ],
-    "資金": [
-     "OBV 創 60 日新高且收紅",
-     "量比>2.0 且收紅",
-     "量比>1.5 且收紅",
-     "量縮後放量收紅"
-    ],
-    "籌碼": [
-     "投信連 3 日買超",
-     "投信連 5 日買超"
-    ]
-   },
-   "entry_date": "20261013",
-   "entry_price": 1520.0,
-   "last_close": 1325.0,
-   "days": 14,
-   "ret": -0.1357,
-   "in_rank": false,
-   "replayed": true,
-   "support": false,
-   "sell_reasons": {
-    "停損": [
-     "收盤比買價跌 10%"
-    ]
-   },
-   "sell_signal_date": "20261103",
-   "exit_date": "20261104",
-   "exit_price": 1320.0,
-   "closed_on": "20261104"
   }
  ],
  "rank_lights": {
@@ -6682,7 +6649,7 @@
  "summary": {
   "n": 121,
   "win": 0.157,
-  "mean": -0.0847
+  "mean": -0.0839
  },
  "intraday_watch": []
 }
